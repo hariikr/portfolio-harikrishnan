@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0c0a">
 <title>Harikrishnan Aneesh — Software Engineer</title>
-<meta name="description" content="Software engineer building production AI systems and reliable infrastructure.">
+<meta name="description" content="Software engineer building multi-agent harness systems, conversation-to-SQL workflows and agent evals.">
 <meta property="og:title" content="Harikrishnan Aneesh — Software Engineer">
 <meta property="og:description" content="Software engineer building production AI systems and reliable infrastructure.">
 <meta property="og:url" content="https://harikrishnananeesh.in/">
@@ -396,8 +396,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         <div class="srow"><span class="ix">/01</span><h3>Dart &amp; Flutter</h3><p>macOS · Windows · iOS · Android</p></div>
         <div class="srow"><span class="ix">/02</span><h3>Rust &amp; C</h3><p>flutter_rust_bridge · dart:ffi · FFmpeg</p></div>
         <div class="srow"><span class="ix">/03</span><h3>Supabase &amp; PostgreSQL</h3><p>RLS · RPCs · triggers · Edge Functions</p></div>
-        <div class="srow"><span class="ix">/04</span><h3>LLM agents</h3><p>tool calling · model routing · tracing</p></div>
-        <div class="srow"><span class="ix">/05</span><h3>Evals</h3><p>SQL-agent harness on PostHog data</p></div>
+        <div class="srow"><span class="ix">/04</span><h3>Multi-agent systems</h3><p>recursive harness · tool calling · MCP client</p></div>
+        <div class="srow"><span class="ix">/05</span><h3>Evals &amp; SQL</h3><p>end-to-end agent evals · BEAVER text-to-SQL</p></div>
         <div class="srow"><span class="ix">/06</span><h3>Offline-first</h3><p>Drift · SQLite · two-way sync</p></div>
         <div class="srow"><span class="ix">/07</span><h3>Payments</h3><p>Razorpay checkout · webhooks · invoices</p></div>
         <div class="srow"><span class="ix">/08</span><h3>Security</h3><p>Matrix E2EE · JWT checks · least privilege</p></div>
@@ -414,7 +414,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
             <h3>Software <span class="em">Engineer</span></h3>
             <div class="org">Intbox.ai (formerly Zeldin) · Kochi</div>
             <ul>
-              <li><span><b>Agents and evals:</b> tool-calling agents that answer questions over users' business data, and a SQL-agent eval harness on PostHog data</span></li>
+              <li><span><b>Multi-agent recursive harness:</b> worked on the harness system that orchestrates tool-calling agents over users' business data</span></li>
+              <li><span><b>Conversation-to-SQL:</b> workflows that extract structured information from conversations into SQL, benchmarked against <a href="https://arxiv.org/abs/2409.02038" target="_blank" rel="noopener">BEAVER</a></span></li>
+              <li><span><b>Evals:</b> an end-to-end agent evaluation pipeline, including a SQL-agent harness on PostHog data</span></li>
+              <li><span><b>MCP:</b> MCP client integration for connecting agents to external tools</span></li>
               <li><span><b>LLM gateway:</b> a proxy with model routing, request tracing and per-user usage metering</span></li>
               <li><span><b>Billing:</b> owned from the first schema through three redesigns, with pricing functions, Razorpay webhooks, credits, coupons, seats and trials</span></li>
               <li><span><b>Offline sync:</b> Drift repositories with two-way Supabase sync, soft deletes and timestamp conflict rules</span></li>
@@ -473,11 +476,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
           <div class="txt">
             <span class="cat">— Intbox.ai · AI</span>
             <h3>Agents &amp; <span class="em">evals</span></h3>
-            <div class="chips"><span>Dart</span><span>Tool calling</span><span>Evals</span><span>PostHog</span></div>
-            <p>People ask questions over data pulled from their chats, so answers have to be right and costs have to be visible.</p>
+            <div class="chips"><span>Dart</span><span>SQL</span><span>MCP</span><span>Evals</span><span>PostHog</span></div>
+            <p>People ask questions over data pulled from their conversations, so answers have to be right and costs have to be visible.</p>
             <ul>
-              <li>Tool-calling agents for location and inventory search, delivering sub-second query resolution with response caching</li>
-              <li>Continuous eval harness on PostHog production telemetry to catch SQL drift and hallucination before release</li>
+              <li>Multi-agent recursive harness system with tool-calling agents for location and inventory search and response caching</li>
+              <li>Conversation-to-SQL extraction workflows, benchmarked against BEAVER, an enterprise text-to-SQL benchmark</li>
+              <li>End-to-end agent evaluation pipeline, with a SQL-agent harness on PostHog data, to catch SQL drift and hallucination before release</li>
+              <li>MCP client integration to connect agents to external tools</li>
               <li>High-throughput LLM gateway proxy with model routing, request tracing, and per-user token metering</li>
             </ul>
           </div>
